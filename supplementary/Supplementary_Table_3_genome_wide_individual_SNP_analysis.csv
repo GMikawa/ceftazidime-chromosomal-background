@@ -1,0 +1,2 @@
+Analysis group,SNPs available outside 30 predefined loci,Formally tested SNPs,Minimum raw p-value,Bonferroni threshold,Bonferroni-significant SNPs,Minimum BH-FDR q-value,BH-FDR-significant SNPs
+blaTEM-1-only,27988,13351,0.0001344449871528,3.745037824882032e-06,0,0.98117699706611,0

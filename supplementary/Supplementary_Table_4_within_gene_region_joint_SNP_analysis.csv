@@ -1,0 +1,2 @@
+Analysis group,Formally represented SNPs,Formally tested gene-centred regions,Minimum raw p-value,Bonferroni threshold,Bonferroni-significant regions,Minimum BH-FDR q-value,BH-FDR-significant regions
+blaTEM-1-only,13351,1359,0.000746780367003,3.679175864606328e-05,0,0.7213688685973744,0

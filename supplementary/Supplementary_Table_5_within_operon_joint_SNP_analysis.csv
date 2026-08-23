@@ -1,0 +1,2 @@
+Analysis group,Formally tested operons,Minimum raw p-value,Bonferroni threshold,Bonferroni-significant operons,Minimum BH-FDR q-value,BH-FDR-significant operons
+blaTEM-1-only,265,0.0018592950659546,0.00018867924528301889,0,0.4927131924779929,0

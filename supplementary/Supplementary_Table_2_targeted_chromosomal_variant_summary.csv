@@ -1,0 +1,4 @@
+β-lactamase,Formally tested nucleotide-state comparisons,Minimum raw p-value,Minimum FDR-adjusted p-value,FDR-significant comparisons
+blaTEM-1,2131,0.0001596284909552,0.3401683142255312,0
+blaCTX-M-15,2384,0.0021941929757674,0.7760279703329507,0
+blaCMY-2,2373,0.0012539946041522,0.9641373931108524,0
