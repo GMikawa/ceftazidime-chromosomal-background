@@ -1,0 +1,16 @@
+metric,value
+Pathogens,1672
+MG1655 reference length bp,4641652
+Strict core bp before tested-region exclusion,788324
+Strict core bp after tested-region exclusion,772722
+Candidate core SNP positions,108322
+Complete biallelic core SNPs retained,27988
+Relatedness matrix rows,1672
+Relatedness matrix columns,1672
+Mean relatedness diagonal,1.0000000000000002
+Maximum matrix asymmetry,0.0
+Minimum eigenvalue,-1.044103624598071e-13
+Eigenvalues below -1e-8,0
+Tested coding regions excluded,30
+Tested upstream regions excluded,30
+Acquired AMR genes included in relatedness,No

@@ -1,0 +1,12 @@
+{
+  "state_codes": {
+    "0": "A",
+    "1": "C",
+    "2": "G",
+    "3": "T",
+    "4": "-"
+  },
+  "missing_code": 255,
+  "missing_definition": "No accepted sequence was available for the region. For an upstream region this can also mean that the selected coding coordinates could not be reproduced exactly, the 300 bp window reached a contig edge, or the upstream sequence contained an ambiguous nucleotide. Missing is not treated as an alignment gap.",
+  "alignment_gap_definition": "Code 4 represents '-' within an available fixed multiple-sequence alignment and is a valid state."
+}
