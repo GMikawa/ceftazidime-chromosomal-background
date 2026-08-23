@@ -1,0 +1,9 @@
+metric,value
+Target AMR gene,blaTEM-1
+Target-gene-only pathogens,176
+Observed relatedness variance fraction,0.6111421090936641
+Valid permutations,1000
+Mean permuted variance fraction,0.014041604846483872
+95th percentile permuted variance fraction,0.06407400021061806
+Permutations >= observed,2
+Empirical p-value,0.002997002997002997

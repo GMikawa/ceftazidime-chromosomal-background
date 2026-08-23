@@ -1,0 +1,9 @@
+metric,value
+Target AMR gene,blaCMY-2
+Target-gene-only pathogens,102
+Observed relatedness variance fraction,0.0007286481835473127
+Valid permutations,1000
+Mean permuted variance fraction,0.01991763079261557
+95th percentile permuted variance fraction,0.10274685699797914
+Permutations >= observed,362
+Empirical p-value,0.3626373626373626

@@ -1,0 +1,8 @@
+parameter,value
+intercept_null_model,-0.7343611784851886
+sigma_g_squared,4.171706524657383
+sigma_e_squared,2.6543760878533256
+delta_sigma_e2_over_sigma_g2,0.6362806377112844
+relatedness_variance_fraction,0.6111421090936641
+minimum_raw_K_eigenvalue,-2.1301009017724283e-15
+REML_profile_objective,358.1187516115416

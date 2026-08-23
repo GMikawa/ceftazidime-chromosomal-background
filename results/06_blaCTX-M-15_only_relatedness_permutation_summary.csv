@@ -1,0 +1,9 @@
+metric,value
+Target AMR gene,blaCTX-M-15
+Target-gene-only pathogens,137
+Observed relatedness variance fraction,0.005040686907069595
+Valid permutations,1000
+Mean permuted variance fraction,0.015121861198355215
+95th percentile permuted variance fraction,0.08875446893441542
+Permutations >= observed,298
+Empirical p-value,0.2987012987012987
