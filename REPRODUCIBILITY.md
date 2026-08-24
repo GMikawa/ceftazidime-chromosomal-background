@@ -96,4 +96,32 @@ Place the files as follows under `Genome_MIC_AMR_Emergence/`.
 - `04_population_structure_qc_summary.csv`
 
 For complete reconstruction from the earliest stage, run Notebooks 01–04 sequentially using the Zenodo inputs instead.
+
+## Notebook 06 result files
+
+The selected Notebook 06 outputs provided in the GitHub `results/` directory should be placed under:
+
+`Genome_MIC_AMR_Emergence/05_Association_Analysis/Notebook06/`
+
+using these three subfolders:
+
+### `blaTEM-1/`
+
+- `06_blaTEM-1_only_pathogen_cohort.csv`
+- `06_blaTEM-1_only_REML_variance_components.csv`
+- `06_blaTEM-1_only_relatedness_permutation_summary.csv`
+
+### `blaCTX-M-15/`
+
+- `06_blaCTX-M-15_only_pathogen_cohort.csv`
+- `06_blaCTX-M-15_only_REML_variance_components.csv`
+- `06_blaCTX-M-15_only_relatedness_permutation_summary.csv`
+
+### `blaCMY-2/`
+
+- `06_blaCMY-2_only_pathogen_cohort.csv`
+- `06_blaCMY-2_only_REML_variance_components.csv`
+- `06_blaCMY-2_only_relatedness_permutation_summary.csv`
+
+These files are sufficient for Notebook 11 to regenerate manuscript Figure 2 without rerunning Notebook 06.
   
