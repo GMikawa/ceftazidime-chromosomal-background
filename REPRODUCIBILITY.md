@@ -54,4 +54,46 @@ Place both files in:
 These derived annotation files are not redistributed with this repository or the Zenodo archive. They should be reconstructed from the corresponding EcoCyc/RegulonDB source data.
 
 Notebook 09 validates that the metadata identifies EcoCyc v27.0 and downloads the full EcoCyc v27.0 MG1655 gene annotation when the local gene XML file is absent.
+
+## Processed GitHub data
+
+The `data/` directory contains selected processed outputs that can be used to reproduce the downstream analyses without repeating all earlier computational stages.
+
+Place the files as follows under `Genome_MIC_AMR_Emergence/`.
+
+### Notebook 01 output
+
+`02_Data_Preparation/Notebook01/`
+
+- `01_model_c_observed_mic_cohort.csv`
+
+### Notebook 02 outputs
+
+`02_Data_Preparation/Notebook02/`
+
+- `02_ceftazidime_analysis_cohort.csv`
+- `02_ceftazidime_candidate_acquired_beta_lactamase_presence.csv.gz`
+- `02_ceftazidime_chromosomal_sequences.csv.gz`
+
+### Notebook 03 outputs
+
+`02_Data_Preparation/Notebook03/`
+
+- `03_ceftazidime_pathogen_index.csv`
+- `03_chromosomal_coding_and_upstream_variable_position_index.csv`
+- `03_chromosomal_coding_and_upstream_variable_state_matrix.npz`
+- `03_nucleotide_state_dictionary.json`
+
+### Notebook 04 outputs
+
+`04_Population_Structure/Notebook04/`
+
+- `04_candidate_core_snp_positions.csv.gz`
+- `04_core_snp_genotype_matrix.npz`
+- `04_core_snp_metadata.csv.gz`
+- `04_genome_partition_manifest.csv`
+- `04_genome_wide_relatedness_matrix.npz`
+- `04_population_structure_qc_summary.csv`
+
+For complete reconstruction from the earliest stage, run Notebooks 01–04 sequentially using the Zenodo inputs instead.
   
