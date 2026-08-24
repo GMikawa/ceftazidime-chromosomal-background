@@ -27,3 +27,16 @@ After downloading and extracting the Zenodo archive, place the following four ZI
 - `25_model_c_pathogen_kernel_candidate_components.zip`
 - `15B_full_gene_genomic_antibiotic_kernels_outputs.zip`
 - `24_targeted_amr_sequence_kernel_candidates_outputs.zip`
+
+## Notebook 10 SNP-state checkpoints
+
+The Zenodo archive also contains 34 SNP-state checkpoint files:
+
+`04_snp_states_0001.npz` through `04_snp_states_0034.npz`
+
+Place all 34 files in:
+
+`Genome_MIC_AMR_Emergence/04_Population_Structure/Notebook04/checkpoints/snp_states/`
+
+These files are required by Notebook 10 to reconstruct the multiallelic genome-wide relatedness sensitivity analysis.
+  
