@@ -6,3 +6,5 @@ authors:
   - family-names: "Mikawa"
     given-names: "Yoshikazu G."
 license: MIT
+
+repository-code: "https://github.com/GMikawa/ceftazidime-chromosomal-background"
