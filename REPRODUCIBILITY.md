@@ -39,4 +39,19 @@ Place all 34 files in:
 `Genome_MIC_AMR_Emergence/04_Population_Structure/Notebook04/checkpoints/snp_states/`
 
 These files are required by Notebook 10 to reconstruct the multiallelic genome-wide relatedness sensitivity analysis.
+
+## Notebook 09 EcoCyc/RegulonDB dependency
+
+Notebook 09 requires two externally prepared operon-annotation files derived from EcoCyc v27.0 / RegulonDB 12.0:
+
+- `EcoCyc_v27.0_operon_gene_map.tsv`
+- `EcoCyc_v27.0_operon_metadata.json`
+
+Place both files in:
+
+`Genome_MIC_AMR_Emergence/01_Raw_Data/RegulonDB/`
+
+These derived annotation files are not redistributed with this repository or the Zenodo archive. They should be reconstructed from the corresponding EcoCyc/RegulonDB source data.
+
+Notebook 09 validates that the metadata identifies EcoCyc v27.0 and downloads the full EcoCyc v27.0 MG1655 gene annotation when the local gene XML file is absent.
   
