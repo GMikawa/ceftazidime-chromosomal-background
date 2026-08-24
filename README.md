@@ -25,3 +25,7 @@ The Zenodo archive contains:
 - `25_model_c_pathogen_kernel_candidate_components.zip`.
 
 Raw NCBI genome assemblies are not redistributed.
+
+## Reproducibility
+
+Detailed instructions for reconstructing the analysis environment, placing the GitHub and Zenodo data files, and running the notebooks are provided in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
