@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this repository, please cite the associated study."
 type: software
 title: "Ceftazidime chromosomal background"
+version: "1.0.0"
+date-released: 2026-08-24
 authors:
   - family-names: "Mikawa"
     given-names: "Yoshikazu G."
