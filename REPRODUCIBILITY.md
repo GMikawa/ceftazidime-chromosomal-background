@@ -124,4 +124,20 @@ using these three subfolders:
 - `06_blaCMY-2_only_relatedness_permutation_summary.csv`
 
 These files are sufficient for Notebook 11 to regenerate manuscript Figure 2 without rerunning Notebook 06.
+
+## Notebook execution order
+
+For complete reconstruction, run the notebooks in numerical order:
+
+1. Notebook 01 — audit and construct the MIC cohort
+2. Notebook 02 — construct the ceftazidime genomic cohort
+3. Notebook 03 — reconstruct chromosomal coding and upstream positions
+4. Notebook 04 — construct genome-wide relatedness
+5. Notebook 05 — targeted chromosomal association analysis
+6. Notebook 06 — acquired β-lactamase-specific chromosomal-background analysis
+7. Notebook 07 — blaTEM-1-only genome-wide individual SNP analysis
+8. Notebook 08 — blaTEM-1-only genome-wide gene-region analysis
+9. Notebook 09 — blaTEM-1-only within-operon joint SNP analysis
+10. Notebook 10 — multiallelic genome-wide relatedness sensitivity analysis
+11. Notebook 11 — manuscript figure generation
   
