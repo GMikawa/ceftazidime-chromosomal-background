@@ -1,0 +1,4 @@
+comparison,n_total,null_common_fraction,RLRT_statistic,bootstrap_replicates,bootstrap_exceedances,bootstrap_seed,p_raw,p_Holm,Monte_Carlo_SE,Monte_Carlo_tail_CI_lower,Monte_Carlo_tail_CI_upper
+Omnibus: all three groups,415,0.2776185878,12.62671378,9999,21,20261223,0.0022,,0.0004685253462,0.001300518572,0.003208611828
+blaTEM-1-only vs blaCTX-M-15-only,313,0.2792133208,12.26372107,9999,4,20261224,0.0005,0.001,0.0002235508891,0.0001090078499,0.001023941649
+blaTEM-1-only vs blaCMY-2-only,278,0.5189839182,1.071725773,9999,3126,20261225,0.3127,0.3127,0.004635932592,0.303550728,0.3218210438

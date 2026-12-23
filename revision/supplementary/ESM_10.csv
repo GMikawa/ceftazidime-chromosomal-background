@@ -1,0 +1,90 @@
+gene_label,n_present,n_absent,meets_10_present_10_absent_rule,formally_testable_interactions,fdr_significant_interactions,distinct_chromosomal_patterns,fdr_significant_fraction,screening_status
+blaTEM-1,568,1104,True,3611,1458,963,0.40376627,Formally tested
+blaCTX-M-15,424,1248,True,2868,471,424,0.164225941,Formally tested
+blaCMY-2,212,1460,True,3072,218,171,0.0709635417,Formally tested
+blaOXA-1,188,1484,True,1935,33,31,0.0170542636,Formally tested
+blaCTX-M-1,150,1522,True,1741,0,0,0,Formally tested
+blaCTX-M-27,148,1524,True,1673,26,23,0.0155409444,Formally tested
+blaOXA-48,102,1570,True,2200,6,6,0.00272727273,Formally tested
+blaTEM,99,1573,True,2250,0,0,0,Formally tested
+blaCTX-M-55,60,1612,True,1640,0,0,0,Formally tested
+blaSHV-12,40,1632,True,1083,0,0,0,Formally tested
+blaCTX-M-14,32,1640,True,1184,0,0,0,Formally tested
+blaOXA,29,1643,True,17,17,14,1,Formally tested
+blaDHA-1,16,1656,True,0,0,0,,Eligible; no formally testable interactions
+blaCTX-M,15,1657,True,0,0,0,,Eligible; no formally testable interactions
+blaTEM-52,12,1660,True,0,0,0,,Eligible; no formally testable interactions
+blaCTX-M-32,11,1661,True,0,0,0,,Eligible; no formally testable interactions
+blaCTX-M-8,9,1663,False,0,0,0,,Below representation requirement
+blaTEM-176,9,1663,False,0,0,0,,Below representation requirement
+blaOXA-244,8,1664,False,0,0,0,,Below representation requirement
+blaCMY,7,1665,False,0,0,0,,Below representation requirement
+blaSHV-1,7,1665,False,0,0,0,,Below representation requirement
+blaKPC-2,6,1666,False,0,0,0,,Below representation requirement
+blaCTX-M-2,5,1667,False,0,0,0,,Below representation requirement
+blaCTX-M-65,5,1667,False,0,0,0,,Below representation requirement
+blaTEM-40,5,1667,False,0,0,0,,Below representation requirement
+blaCTX-M-3,4,1668,False,0,0,0,,Below representation requirement
+blaKPC-3,4,1668,False,0,0,0,,Below representation requirement
+blaOXA-181,4,1668,False,0,0,0,,Below representation requirement
+blaOXA-2,4,1668,False,0,0,0,,Below representation requirement
+blaTEM-135,4,1668,False,0,0,0,,Below representation requirement
+blaTEM-32,4,1668,False,0,0,0,,Below representation requirement
+blaCMY-42,3,1669,False,0,0,0,,Below representation requirement
+blaLAP-2,3,1669,False,0,0,0,,Below representation requirement
+blaOXA-10,3,1669,False,0,0,0,,Below representation requirement
+blaTEM-30,3,1669,False,0,0,0,,Below representation requirement
+blaTEM-33,3,1669,False,0,0,0,,Below representation requirement
+blaCMY-4,2,1670,False,0,0,0,,Below representation requirement
+blaCTX-M-9,2,1670,False,0,0,0,,Below representation requirement
+blaOXA-9,2,1670,False,0,0,0,,Below representation requirement
+blaVIM-4,2,1670,False,0,0,0,,Below representation requirement
+blaCARB-2,1,1671,False,0,0,0,,Below representation requirement
+blaCMY-145,1,1671,False,0,0,0,,Below representation requirement
+blaCMY-59,1,1671,False,0,0,0,,Below representation requirement
+blaCMY-6,1,1671,False,0,0,0,,Below representation requirement
+blaDHA,1,1671,False,0,0,0,,Below representation requirement
+blaNDM-1,1,1671,False,0,0,0,,Below representation requirement
+blaNDM-5,1,1671,False,0,0,0,,Below representation requirement
+blaOXA-1397,1,1671,False,0,0,0,,Below representation requirement
+blaOXA-519,1,1671,False,0,0,0,,Below representation requirement
+blaSHV,1,1671,False,0,0,0,,Below representation requirement
+blaSHV-2A,1,1671,False,0,0,0,,Below representation requirement
+blaTEM-116,1,1671,False,0,0,0,,Below representation requirement
+blaTEM-12,1,1671,False,0,0,0,,Below representation requirement
+blaTEM-190,1,1671,False,0,0,0,,Below representation requirement
+blaTEM-20,1,1671,False,0,0,0,,Below representation requirement
+blaTEM-35,1,1671,False,0,0,0,,Below representation requirement
+blaTEM-84,1,1671,False,0,0,0,,Below representation requirement
+blaVIM,1,1671,False,0,0,0,,Below representation requirement
+blaACT,0,1672,False,0,0,0,,Absent
+blaCMY-141,0,1672,False,0,0,0,,Absent
+blaCTX-M-104,0,1672,False,0,0,0,,Absent
+blaCTX-M-134,0,1672,False,0,0,0,,Absent
+blaCTX-M-24,0,1672,False,0,0,0,,Absent
+blaCTX-M-64,0,1672,False,0,0,0,,Absent
+blaHER,0,1672,False,0,0,0,,Absent
+blaHER-3,0,1672,False,0,0,0,,Absent
+blaIMP-1,0,1672,False,0,0,0,,Absent
+blaKPC-4,0,1672,False,0,0,0,,Absent
+blaLAP-1,0,1672,False,0,0,0,,Absent
+blaNDM,0,1672,False,0,0,0,,Absent
+blaNDM-6,0,1672,False,0,0,0,,Absent
+blaNDM-7,0,1672,False,0,0,0,,Absent
+blaNDM-9,0,1672,False,0,0,0,,Absent
+blaOXA-484,0,1672,False,0,0,0,,Absent
+blaPSE,0,1672,False,0,0,0,,Absent
+blaSFO-1,0,1672,False,0,0,0,,Absent
+blaSHV-2,0,1672,False,0,0,0,,Absent
+blaSHV-7,0,1672,False,0,0,0,,Absent
+blaTEM-103,0,1672,False,0,0,0,,Absent
+blaTEM-169,0,1672,False,0,0,0,,Absent
+blaTEM-17,0,1672,False,0,0,0,,Absent
+blaTEM-19,0,1672,False,0,0,0,,Absent
+blaTEM-207,0,1672,False,0,0,0,,Absent
+blaTEM-208,0,1672,False,0,0,0,,Absent
+blaTEM-214,0,1672,False,0,0,0,,Absent
+blaTEM-31,0,1672,False,0,0,0,,Absent
+blaTEM-34,0,1672,False,0,0,0,,Absent
+blaTEM-57,0,1672,False,0,0,0,,Absent
+blaVEB-5,0,1672,False,0,0,0,,Absent

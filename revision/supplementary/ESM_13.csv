@@ -1,0 +1,6 @@
+analysis,group,original_n,retained_n,c_g,log2_MIC_sample_variance,f_g_star,ci_lower,ci_upper,sigma_g2_star,sigma_e2,replicates,exceedances,empirical_p,simulation_seed,distance_threshold_SNPs,selection_seed,RLRT_statistic,null_common_fraction
+BioProject-restricted (PRJNA1297298),blaTEM-1-only,176,147,0.7448062899,2.811294425,0.3602457093,0.1130062237,0.6535034002,1.23772839,2.198061011,9999,93,0.0094,20261223,,,,
+Clonal de-replication (5 SNPs),blaTEM-1-only,176,105,0.9262242372,4.809369148,0.5699284346,0.2134510952,0.8440730946,3.416807322,2.5783442,9999,3,0.0004,20261224,5,20261223,,
+Clonal de-replication (5 SNPs),blaCTX-M-15-only,137,73,0.9771702454,1.041476408,0.01280402194,0,0.4435504832,0.01334336802,1.028779809,9999,3043,0.3044,20261224,5,20261223,,
+Clonal de-replication (5 SNPs),blaCMY-2-only,102,75,0.9626993441,1.071922429,0,0,0.2697479232,0,1.071922429,9999,9999,1,20261224,5,20261223,,
+Clonal de-replication omnibus RLRT,All three groups,415,253,,,,,,,,9999,181,0.0182,20261225,5,20261223,8.03490252,0.2563899194

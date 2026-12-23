@@ -29,3 +29,12 @@ Raw NCBI genome assemblies are not redistributed.
 ## Reproducibility
 
 Detailed instructions for reconstructing the analysis environment, placing the GitHub and Zenodo data files, and running the notebooks are provided in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+
+## Major revision (23 December 2026)
+
+The additional statistical analyses for the revised manuscript are documented in
+[the revision reproducibility guide](revision/README.md). The original analysis notebooks,
+processed inputs and results remain unchanged. The revision directory contains
+the seven additional notebooks, saved numerical results, supplementary tables
+and the minimal public BioProject accession mapping required for the sensitivity
+analysis.

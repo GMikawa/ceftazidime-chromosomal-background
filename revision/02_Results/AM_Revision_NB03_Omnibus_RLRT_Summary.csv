@@ -1,0 +1,2 @@
+null_common_fraction,observed_rlrt,bootstrap_replicates,seed,exceedances,bootstrap_p_value,monte_carlo_se,monte_carlo_tail_ci_lower,monte_carlo_tail_ci_upper,max_abs_NB02_fraction_difference,max_abs_bootstrap_dense_grid_difference,bootstrap_q95_RLRT
+0.2776185878351634,12.62671378260819,9999,20261223,21,0.0022,0.0004685253461660319,0.001300518571657478,0.003208611828181078,2.003047783194489e-08,1.70530256582424e-13,6.567657492967425
